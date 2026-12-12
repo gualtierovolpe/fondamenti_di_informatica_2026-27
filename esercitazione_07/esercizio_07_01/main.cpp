@@ -1,5 +1,5 @@
 #include <iostream>
-#include <cmath>
+#include <cmath> 
 
 // Struttura per equazioni di primo grado
 struct equazione_1 {
